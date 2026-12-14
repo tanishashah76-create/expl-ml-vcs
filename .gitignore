@@ -1,0 +1,25 @@
+# Dataset files
+*.csv
+
+# Machine Learning model files
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.model
+
+# Virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Temporary files
+*.log
+*.tmp
