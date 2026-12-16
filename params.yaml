@@ -1,0 +1,16 @@
+
+data:
+  path: data/raw/iris.csv
+  target_column: species
+
+training:
+  test_size: 0.2
+  random_state: 42
+
+model:
+  n_estimators: 100
+  max_depth: 5
+  random_state: 42
+
+output:
+  model_path: models/model.pkl
