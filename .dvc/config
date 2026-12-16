@@ -1,0 +1,4 @@
+[core]
+    remote = temp
+['remote "temp"']
+    url = C:\Users\Tanisha shah\dvc-storage
