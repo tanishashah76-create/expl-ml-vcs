@@ -9,7 +9,7 @@ training:
 
 model:
   n_estimators: 200
-  max_depth: 8
+  max_depth: 10
   random_state: 42
 
 output:
